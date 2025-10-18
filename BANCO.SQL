@@ -1,0 +1,8 @@
+CREATE DATABASE crud_mvc;
+USE crud_mvc;
+
+CREATE TABLE produtos (
+  id INT  AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(255) NOT NULL,
+  preco DECIMAL(10,2) NOT NULL
+);
